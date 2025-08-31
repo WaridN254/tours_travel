@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Core System Colors */
+    --color-background: #FEFCF8; /* warm off-white */
+    --color-foreground: #2C1810; /* deep brown */
+    --color-border: rgba(212, 165, 116, 0.2); /* warm savanna gold 20% */
+    --color-input: #F5F2ED; /* subtle warm gray */
+    --color-ring: #D4A574; /* warm savanna gold */
+    
+    /* Card Colors */
+    --color-card: #FFFFFF; /* white */
+    --color-card-foreground: #2C1810; /* deep brown */
+    --color-popover: #FFFFFF; /* white */
+    --color-popover-foreground: #2C1810; /* deep brown */
+    
+    /* Muted Colors */
+    --color-muted: #F5F2ED; /* subtle warm gray */
+    --color-muted-foreground: #6B5B4F; /* medium brown */
+    
+    /* Brand Colors */
+    --color-primary: #D4A574; /* warm savanna gold */
+    --color-primary-foreground: #FFFFFF; /* white */
+    --color-secondary: #8B4513; /* rich earth brown */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    
+    /* State Colors */
+    --color-destructive: #C44536; /* terracotta red */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    --color-accent: #FF6B35; /* sunset orange */
+    --color-accent-foreground: #FFFFFF; /* white */
+    --color-success: #4A7C59; /* forest green */
+    --color-success-foreground: #FFFFFF; /* white */
+    --color-warning: #E4A853; /* amber */
+    --color-warning-foreground: #2C1810; /* deep brown */
+    --color-error: #C44536; /* terracotta red */
+    --color-error-foreground: #FFFFFF; /* white */
+    
+    /* Text Colors */
+    --color-text-primary: #2C1810; /* deep brown */
+    --color-text-secondary: #6B5B4F; /* medium brown */
+    
+    /* Surface Colors */
+    --color-surface: #F5F2ED; /* subtle warm gray */
+    --color-surface-foreground: #2C1810; /* deep brown */
+  }
+
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+  
+  body, p, span, div, button, input, textarea, select {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  .font-caption {
+    font-family: 'Source Sans Pro', sans-serif;
+  }
+  
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer components {
+  .shadow-organic {
+    box-shadow: 0 4px 20px rgba(212, 165, 116, 0.15);
+  }
+  
+  .shadow-organic-sm {
+    box-shadow: 0 2px 10px rgba(212, 165, 116, 0.1);
+  }
+  
+  .shadow-organic-lg {
+    box-shadow: 0 8px 30px rgba(212, 165, 116, 0.2);
+  }
+  
+  .glass-morphism {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.8);
+  }
+  
+  .transition-organic {
+    transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+  }
+  
+  .hover-lift {
+    transition: transform 0.2s cubic-bezier(0.4, 0.0, 0.2, 1);
+  }
+  
+  .hover-lift:hover {
+    transform: scale(1.02);
+  }
+}
